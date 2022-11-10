@@ -1,0 +1,9 @@
+- Importing ET as raw (ongoing as a MNE PR, by Scott: https://github.com/mne-tools/mne-python/pull/11152)
+- Merge ET raw and EEG raw into a single raw
+- Export EEG-ET raw into BIDS
+- Initial QC checks 
+    - Validate event structure completeness 
+    - Validate timing accuracy (sanity checks)
+    - Validate recording parameters (e.g., sampling rate, ...)
+    - Quality control of the experimental data (e.g., percentage of time with gaze data present)
+- Generate initial data report (% of reject trial, stats, distribution of response time, EEG/electrode coregistration)
