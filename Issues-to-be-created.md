@@ -1,8 +1,8 @@
 - Importing ET as raw (ongoing as a MNE PR, by Scott: https://github.com/mne-tools/mne-python/pull/11152)
 - Pylossless ( https://github.com/lina-usc/pylossless )
-- Merge ET raw and EEG raw into a single raw
+- Merge ET raw and EEG raw into a single raw (Future MNE-Python PR?)
 - Export EEG-ET raw into BIDS
-- Renaming of events (user-friendly instead of 4-characters tag; with a script that never makes mistakes)
+- Renaming of events (user-friendly instead of 4-character tag; with a script that never makes mistakes)
 - Initial QC checks 
     - Validate event structure completeness 
     - Validate timing accuracy (sanity checks)
